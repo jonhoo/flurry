@@ -151,7 +151,7 @@
 //! applies when the number of nodes in a bin exceeds a threshold. These `BinEntry::Tree` bins use
 //! a balanced tree to hold nodes (a specialized form of red-black trees), bounding search time to
 //! `O(log N)`. Each search step in such a bin is at least twice as slow as in a regular list, but
-//! given that N cannot exceed `(1<<64)` (before running out of adresses) this bounds search steps,
+//! given that N cannot exceed `(1<<64)` (before running out of addresses) this bounds search steps,
 //! lock hold times, etc, to reasonable constants (roughly 100 nodes inspected per operation worst
 //! case). `BinEntry::Tree` nodes (`BinEntry::TreeNode`s) also maintain the same `next` traversal
 //! pointers as regular nodes, so can be traversed in iterators in a similar way.
